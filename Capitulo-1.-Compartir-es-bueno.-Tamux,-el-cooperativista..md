@@ -1,7 +1,6 @@
-
 Palabras clave: Compartir, Aprender, Libertades, Cooperativas, Redes, Confianza, Hackers 
+Índice:
 
-1. Compartir es bueno. Tamux, el cooperativista. 1
 Extranjeros en un bar 2
 La orga. 4
 No soy un pirata. 7
