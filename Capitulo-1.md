@@ -1,7 +1,7 @@
 Capitulo 1: Compartir es bueno. Tamux, el cooperativista. 
 Palabras clave: Compartir, Aprender, Libertades, Cooperativas, Redes, Confianza, Hackers 
 
-Índice:
+# Índice:
 Extranjeros en un bar 2
 La orga. 4
 No soy un pirata. 7
@@ -19,7 +19,7 @@ Bibliografía del capítulo: 39
 Créditos de imágenes: 41
 Glosario: 41
  
-Extranjeros en un bar
+## Extranjeros en un bar
 “Nos vemos a las 19 hs. en el bar”. Fue lo último que Tamux[1] escribió en su mail invitándome a participar por primera vez de una reunión de la red “CiudadLibre”[2]. Previamente habíamos intercambiado correos electrónicos en los que le conté de mi interés en el funcionamiento de la red, a lo que él me respondió con algunos links al blog y la wiki del grupo. También le dije que estaba haciendo mi doctorado en Antropología Social y que quería hacer un estudio etnográfico participando de la red. Mi experiencia de exploración de los links que compartió Tamux me dejó con la impresión de comprender en líneas generales el funcionamiento de la red pero no así las diferencias entre esta “internet barrial y libre” con el servicio WiFi que ofrecía el gobierno de la Ciudad de Buenos Aires.[3]
 Llegué al bar “El Nacional” unos diez minutos más tarde de lo acordado, como para no ser el primero y encontrar al grupo ya reunido. El bar quedaba a unas diez cuadras de mi casa, por lo que me resultaba conocido y alguna que otra vez había tomado un café allí con amigos. Al llegar encontré cuatro mesas ocupadas. En una de ellas un grupo de cinco hombres y una mujer conversaban en un idioma que me pareció reconocer como inglés por lo que asumí que eran turistas extranjeros. Las otras mesas las ocupaban un hombre solo, una pareja de jóvenes y un grupo de tres hombres de mediana edad. Busqué a Tamux pero no pude encontrar a nadie que se pareciera a las fotos que había visto en su blog. Me senté solo en una mesa cerca de la puerta de entrada y pedí un café. Le envié un mensaje de texto a su celular que decía: “Estoy en el bar pero todavía no llegó nadie”. Inmediatamente mi teléfono se quedó sin batería y se apagó. Los extranjeros estaban en frente mío pero en la otra punta del bar y tenían en la mesa un par de walky talky y dos notebooks, lo que me llamó mucho la atención y puso en duda mi hipótesis de que fueran turistas. Estaba pensando en levantarme a preguntar si ellos pertenecían a CiudadLibre, cuando Tamux entró al bar y se acercó a mi mesa. “¿Daniel?”, me preguntó. “Si”, le respondí. “Soy Tamux, vení, ahí está el grupo”, me dijo amablemente mientras me estrechaba la mano. Lo seguí y me senté en la mesa de los que obviamente no eran turistas ni mucho menos extranjeros. Un rato más tarde quien se sentiría extranjero sería yo, tanto por mi forma de utilizar la tecnología como por el conocimiento de lo que ellos denominan “Cultura Libre”[4].
 Tres meses después fui aceptado formalmente en este grupo, los “Libreros”, lo que implicó participar de su lista de correos. Allí pude leer la minuta de la reunión dónde hice mi primera presentación. Leí con asombro que efectivamente yo había sido percibido por el grupo como extranjero no solo simbólico sino también geográfico (García Canclini, 2009): “DanielDaza (...) Hace poco se enteró del proyecto a través de internet, investigando sobre el concepto de RedesLibres. Como es de Colombia, conoce de allí a las Redes Libres.”[5]
