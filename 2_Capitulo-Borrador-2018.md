@@ -219,66 +219,7 @@ Los hippies se dedican a levantar antenas y a dar talleres para aprender a flash
 	El lugar que ocupa la política en el hacer es una de las principales diferencias entre los tres grupos. También ha sido la fuente de conflictos entre ellos y motivo del alejamiento de varios miembros fundadores de cada uno de los grupos.
  
 
-- El código geek de Tixeer
-	Cuando conocí a Tixeer llevaba un sombrero y un chaleco de pescador, ambos de color negro. Tenía una pequeña netbook en la que todo el tiempo escribía cosas. Luego me contó que solía estar de guardia en su trabajo como informático y tenía que responder consultas o resolver incidentes de usuarios on line (que se denominan “tickets”). Su barba larga le daba un aspecto de misterio que me llamó la atención de inmediato. Este informático se formó estudiando en soledad a partir de la lectura de manuales de usuario y el intercambio con otros hackers de la comunidad del Software Libre. Luego realizó estudios formales, en tiempo record (tres años), para obtener las certificaciones que le permitieran trabajar en el mercado de las empresas privadas de software. Tixeer es también uno de los fundadores de una de los grupos con los que trabajé para este estudio, la red de Internet libre CiudadLibre16 o “CILI” y quizá sea el miembro que tiene más nodos activos en esa red (siete). Forma parte del grupo interno que se encarga de la difusión de las actividades de la red y también del dictado de talleres para el armado de antenas. Tixeer representa al grupo que por sus profundos conocimientos técnicos se identifica con el modelo “nerdo” (fanáticos hiperespecializados en informática y nuevas tecnologías). Es un informático “de pura cepa”, un miembro representativo de “los técnicos”, es decir alguien que desde niño se interesó por las computadoras y alcanzó un dominio de las habilidades necesarias para destacarse entre sus pares por sus creaciones tecnológicas.
-	Cuando comencé a recibir los mails de Tixeer no solo me llamaron la atención las advertencias irónicas sobre su forma de escribir que figuraban debajo de su firma, sino también las cinco líneas de “Geek Code” (código geek o de personas fascinadas por la tecnología). La firma y el código geek de Tixeer en sus mails es la siguiente:
-______
-Salu2,
-Tixeer
-I'm powered by linux: Reg #105799
-Adicto a Linux registrado #105799
-PGP ID: 0x3GG07583
-Acentos y enies omitidos deliberadamente. Faltas ortograficas puestas aleatoriamente. Ningun animal ha sido lastimado para la confeccion de este mensaje. Todas las marcas y/o nombres comerciales pertenecen a sus respectivos dueños.
------BEGIN GEEK CODE BLOCK-----
-Version: 3.1
-GED/SS d(-)>- s(-):(--) a+ C>++++ UC(--)? P L(+++++) E W N o K-w> O M V PS PE Y PGP t 5 X R tv b DI D G e h r z
-------END GEEK CODE BLOCK------  
 
-	El humor, la ironía y el juego son recursos frecuentes en la Software Libre utilizados para encontrar nuevas miradas o simplemente un poco de diversión. (Himanen 2002, Zanotti 2013, Coleman 2014). Los  Geeks siempre han usado lenguajes en código17 como por ejemplo el “l337” o Leet, que consiste en reemplazar letras por números y cuyo significado remite a la palabra “elite” tecnológica. En esta forma de escribir “la ortografía y el buen uso de las mayúsculas son relegados a un segundo plano: lo importante es la creatividad” (Puigpinos 2005). Cuando le pregunté por este, para mí, extraño mensaje en clave, Tixeer me respondió que ahí yo iba a encontrar información interesante sobre él, que seguramente no le había preguntado nunca. También me remitió a la Wikipedia para entender bien de que se trata:
-“El código geek es un código artificial formado por las letras y símbolos usados por los geeks para describir su personalidad, sus intereses, su aspecto o algunas opiniones generales. El concepto de la base del código presupone que cualquier característica de un geek puede ser escrita de esta forma sintética. A continuación, otros geek pueden leer el código y tener una idea de cómo es la persona descrita.” Wikipedia, consultada mayo 2016.
-	
-	En la enciclopedia colaborativa encontré una descripción detallada de la historia y el uso del código entre los geeks. Si bien este código no se actualiza desde hace unos veintidos años Tixeer lo continúa utilizando actualmente. Cuando le pregunté por este detalle, me respondió que era porque él se consideraba un informático de la “old school” (vieja escuela) y le habían quedado cosas que para los informáticos noveles eran antiguas. En los años noventa este código se había vuelto una parte importante de la experiencia de los informáticos que se reconocían como geeks. Todos los que se consideraban verdaderos fanáticos de las computadoras utilizaban el “Código Geek” y algunos podían incluso recitarlo de memoria. Tixeer era uno de los que tenían esta habilidad que incluía el descifrado manual. Pero el código también puede ser generado y descifrado utilizando un software especial, el mismo con el que se puede generar. Básicamente consiste en un cuestionario con respuestas codificadas en base a varias alternativas. El descifrado automático del código geek de Tixeer es el siguiente:18
-Geek: GED/SS. Soy un geek de la educación. Un geek de las ciencias sociales.
-Vestido: d(-)>-. Me visto muy parecido a los que se encuentran en los anuncios de catálogo. Soso, aburrido, sin vida ni sentido. Normalmente estoy en jeans y una remera.
-Forma: s(-):(-).  Soy de la altura de un friki promedio. Soy como la mayoría de la gente. Soy tan redondo como un friki promedio. Tiendo a tener una pelea hasta por una brisa fuerte.
-Edad: a+.  Tengo entre 40 y 49 años.
-Computadoras: C>++++. Las computadoras son una herramienta, nada más. Las uso cuando sirven a mi propósito. Pero voy a ser el primero en la fila para obtener la nueva interfaz cibernética instalada en mi cráneo.
-Unix: UC (--)? Tengo una cuenta de Unix para hacer mis cosas. He visto unix y no me ha gustado. DEC reglas!.
-Perl: P.  Sé que Perl existe, pero eso es todo.
-Linux: L(+++++). Sé lo que es Linux, pero eso es todo. Yo soy Linus, me arrastraré ante mí.
-Emacs: E. Sí, sé lo que es emacs y lo uso como mi editor habitual.
-Web: W. Tengo un navegador y una conexión. De vez en cuando los usaré.
-Usenet: N. Usenet Noticias? Claro, lo leí una vez.
-Usenet Oracle: o. He presentado una pregunta, pero nunca se ha encarnado.
-Kibo: K- No me gusta Kibo.
-Windows: w>. Ok, utilizo MS Windows. Pero no me tiene que gustar.
-OS/2: O. Finalmente me las arreglé para conseguir OS/2 instalado pero no estoy demasiado terriblemente impresionado.
-Macintosh: M. Yo uso un mac, pero soy bastante indiferente al respecto.
-VMS: V . He utilizado VMS.
-Política-Social: PS. Realmente no tengo una opinión; Nadie está jugando con mis libertades ahora mismo.
-Política-Económica: PE. Desconfío tanto del gobierno como de los negocios.
-Cypherpunks: Y. Si  Soy bastante indiferente en todo el asunto.
-PGP: PGP . Lo uso desde hace mucho tiempo.
-Trek: T. Es sólo otro programa de televisión.
-Babilonia: 5. Lo he visto, soy bastante indiferente.
-Archivos X: X .   Ho hum. Sólo otro show de Fox.
-Juegos de rol: R.  ¿Juego de rol? Eso es sólo algo que hacer para matar el tiempo un sábado por la tarde.
-Televisión: tv. Miro sólo los programas que realmente valen la pena, como los que se encuentran en el Servicio Público de Radiodifusión, PBS (en inglés: Public Broadcasting Service).
-Libros: b. Leo un periódico y un libro ocasionalmente.
-Dilbert: DI. Leo Dilbert con poca frecuencia, rara vez lo entiendo.
-DOOM!: D. He jugado el juego y soy bastante indiferente.
-Código Geek: G. Sé lo que es el código geek e incluso hice este código.
-Educación: e.  Escuela secundaria terminada.
-Vivienda: h.  Los amigos vienen a visitar cada de vez en cuando para hablar de cosas Geek. Hay un lugar para sentarse.
-Relaciones: r. Salgo periódicamente.
-Sexo [?]: z. He tenido relaciones sexuales. Oh! ¿Quieres decir con alguien más? Entonces no.
-
-	Tixeer responde a las preguntas del “Geek Code” como un juego más que toma con humor. Muchas de las categorías eran desconocidas para mí y tuve que preguntarle varias veces para comprender de que se trataban. Sin embargo otras, me resultaban conocidas ya que en su blog ha publicado varios post sobre el tema Geek algunos de cuyos título son: “¿Qué signo zodiacal geek sos?”, “Ventajas de tener una novia geek” o “Por qué es mejor salir con un geek/a”. En estas publicaciones Tixeer ironiza sobre las características estereotipadas de la personalidad Geek.  Por otro lado, la veracidad de ninguna respuesta está garantizada por completo, por ejemplo en su código dice que solo ha concluido la escuela secundaria y en una entrevista me ha dicho que:
-“A los 16 me termine de recibir de Analista de Sistemas, no me querían  dar el título porque era menor, y encima en poco mas de un año y medio corrido, o dos años y medio calendario, lo hice completo. Eso tampoco les había gustado mucho, esperaban que durara mínimo tres años más ahí y siguiera pagando las matrículas”. (Tixeer, junio, 2015)
-	Sin embargo, otras cuestiones coinciden con lo que he podido conocer de él en el tiempo que compartimos reuniones con el grupo de la red CiudadLibre. Así por ejemplo su uso de Windows o sus posiciones de desconfianza sobre la política y el mundo de los negocios.
-	Por otro lado es interesante resaltar que en la web para armar y descifrar el código una de las categorías a responder es sobre qué tipo de Geek es el informático que responde. Allí encontré que más allá del ambiente de la tecnología, también se puede ser un Geek de los negocios, del arte, de las humanidades, de las leyes, de la medicina, de la filosofía y tantas otras que incluso incluye a las Ciencias Sociales. Al parecer los geeks tienen campos muchos más amplios que los que suele difundir el cine o la televisión:
-Las películas nos muestran dos vertientes, por un lado los geeks técnicos que, mediante su “creatividad” y conocimiento, logran innovaciones como Apple, Facebook, Google, narraciones biográficas sobre las dificultades, rencillas y dinero que ganaron. Y, por otro, nos narran las historias de científicos geeks, como Turner o Stephen Hawking, que realizan descubrimientos científicos que han revolucionado la ciencia. (Erreguerena Albaitero, 2016, p.45)
-	Este pequeño relato de mi trabajo de campo me ayuda a plantear una referencia sobre los informáticos con los que trabajé en mi estudio y también pensar en como se vive un aspecto de la cotidianeidad de un grupo Geek: su comunicación personal atravesada por los códigos.  Ahora voy a desarrollar algunas características de los informáticos desde un plano más amplio que incluye su formación y su ambiente laboral (trabajo, cooperativas y mundo masculino).
 
 
 Cooperativas
