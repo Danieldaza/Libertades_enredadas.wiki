@@ -20,7 +20,8 @@ la cabeza por mail o en persona
 a mucha gente para que arme su propia red.
 Mail de Mago-o, noviembre 2013.
 
-2. RED DIGITAL Y RED SOCIAL 
+2. RED DIGITAL Y RED SOCIAL
+ 
 2.1 INTRODUCCIÓN
 
 	En este capítulo se describen a las Redes Inalámbricas, Libres con Internet Comunitaria (RILIC) como una malla sociotécnica integrada por distintos actores: informáticos, vecinos/as y usuarios finales. A partir de sus propias definiciones de red, libertad y comunidad, se problematizan sus características de ensamblado híbrido.  Definidas por la unión de redes técnicas digitales y redes sociales analógicas, se analizan las características de las complejas relaciones entre humanos y máquinas. Se reconstruyen sus antecedentes indirectos que las vinculan a las radios libres, los radio-aficionados y las redes de activismo ciudadano en Internet.
